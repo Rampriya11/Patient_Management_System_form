@@ -1,0 +1,197 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+  z-index: 10;
+}
+
+.form-box {
+  background: white;
+  width: 900px;
+  border-radius: 6px;
+  box-shadow: 0 0 12px #0002;
+  padding: 32px 32px 10px 32px;
+}
+
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  align-items: flex-end;
+  position: relative;
+}
+
+.select-patient {
+  flex: 1;
+}
+
+.select-patient label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.add-new-patient {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.add-new-patient label {
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #fff;
+  background-color: #2196F3;
+  padding: 6px 14px;
+  border-radius: 0 3px 3px 0;
+  font-weight: 600;
+  user-select: none;
+}
+
+.btn-new-patient {
+  margin-top: 2px;
+  width: 180px;
+  height: 28px;
+  background-color: white;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 3px;
+  color: #000;
+  box-shadow: inset 0 0 0 1px #2196F3;
+}
+
+/* Form grid */
+.grid-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 12px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+.field label {
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #222;
+  user-select: none;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+select {
+  height: 32px;
+  font-size: 15px;
+  padding: 0 8px;
+  border-radius: 3px;
+  border: 1px solid #ccc;
+  background: #fafafa;
+  box-sizing: border-box;
+}
+
+input[readonly] {
+  background: #f3f3f3;
+  color: #555;
+  cursor: not-allowed;
+}
+
+.phone-field .phone-inputs {
+  display: flex;
+  gap: 6px;
+}
+
+.phone-field select,
+.phone-field input[type="text"] {
+  width: 50%;
+}
+
+.required {
+  color: red;
+}
+
+.button-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 4px;
+}
+
+.save-btn {
+  width: 80px;
+  font-size: 16px;
+  color: white;
+  background: #2196F3;
+  border: none;
+  border-radius: 3px;
+  height: 34px;
+  cursor: pointer;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 20;
+}
+
+.modal {
+  background: white;
+  padding: 24px 32px;
+  border-radius: 6px;
+  max-width: 600px;
+  width: 90%;
+  max-height: 80vh;
+  overflow-y: auto;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.modal h2 {
+  margin-top: 0;
+}
+
+.modal pre {
+  background: #f7f7f7;
+  padding: 15px;
+  border-radius: 4px;
+  max-height: 50vh;
+  overflow-y: auto;
+}
+
+.modal-close-btn {
+  margin-top: 20px;
+  background: #2196F3;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  font-size: 15px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .form-box {
+    width: 100%;
+    padding: 20px 10px;
+  }
+  .row {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+}
